@@ -1,0 +1,15 @@
+[package]
+name = "find-duplicates-rs"
+version = "1.0.0"
+edition = "2021"
+description = "Fast duplicate file finder using SHA-256, written from scratch in Rust"
+license = "MIT"
+
+[[bin]]
+name = "find-duplicates-rs"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
